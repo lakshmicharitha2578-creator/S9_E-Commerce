@@ -1,0 +1,147 @@
+/* ===== GENERAL STYLES ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: hotpink;
+}
+
+/* ===== HEADER & NAV ===== */
+header {
+    background: hotpink;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* ===== HOME ===== */
+.home {
+    text-align: center;
+    padding: 60px;
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    background: hotpink;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ===== CART ===== */
+.cart {
+    padding: 20px;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background: hotpink;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ===== LOGIN PAGE ===== */
+.main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, hotpink, #ffb6c1);
+    position: relative;
+}
+
+.main h1 {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+/* LOGIN BOX */
+#loginForm {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+#loginForm h2 {
+    color: hotpink;
+    margin-bottom: 25px;
+}
+
+/* INPUT FIELDS */
+#loginForm input[type="text"],
+#loginForm input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid hotpink;
+    border-radius: 5px;
+    outline: none;
+}
+
+#loginForm input[type="text"]:focus,
+#loginForm input[type="password"]:focus {
+    border-color: #ff69b4;
+}
+
+/* BUTTONS */
+#loginForm input[type="submit"],
+#loginForm input[type="reset"] {
+    width: 45%;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background: hotpink;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#loginForm input[type="reset"] {
+    background: #ff69b4;
+}
+
+#loginForm input[type="submit"]:hover,
+#loginForm input[type="reset"]:hover {
+    opacity: 0.85;
+}
